@@ -1,6 +1,4 @@
-/* ==========================================================================
-   Shree Nakoda Accommodation — Custom Stylesheet
-   ========================================================================== */
+
 
 :root {
   --color-navy: #0F172A;
@@ -20,7 +18,6 @@ h1, h2, h3, h4, .font-heading {
   font-family: 'Plus Jakarta Sans', sans-serif;
 }
 
-/* Uniform Hospitality Lighting & Contrast Polish for Uploaded Hostel Photos */
 .photo-polish {
   filter: brightness(1.03) contrast(1.04) saturate(1.06);
   transition: transform 0.35s ease, filter 0.35s ease;
@@ -30,7 +27,7 @@ h1, h2, h3, h4, .font-heading {
   transform: scale(1.03);
 }
 
-/* Custom Scrollbar */
+
 ::-webkit-scrollbar {
   width: 8px;
 }
